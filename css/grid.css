@@ -1,11 +1,9 @@
 /* xxl */
 :root {
     --col-index: 0;
-    --gutter: 24px;
-}
-
-html {
-    box-sizing: border-box;
+    --gutterX: 24px;
+    --gutterY: 24px;
+    --col-offset: 0;
 }
 
 .block {
@@ -21,8 +19,6 @@ html {
 main {
     margin-left: auto;
     margin-right: auto;
-    max-width: 1320px;
-    background-color: red;
 }
 
 /* row- */
@@ -30,62 +26,57 @@ main {
 .row {
     display: flex;
     flex-wrap: wrap;
-    height: 100px;
-    margin-left: calc(-1 * var(--gutter) / 2);
-    margin-right: calc(-1 * var(--gutter) / 2);
+    margin-left: calc(-1 * var(--gutterX) / 2);
+    margin-right: calc(-1 * var(--gutterX) / 2);
 }
 
-[class^="align-items-"] {
+.row + .row {
+    margin-top: calc(var(--gutterY));
+}
+
+[class*="align-items-"] {
 }
 
 .row.align-items-start {
     align-items: flex-start;
 }
-
 .row.align-items-center {
     align-items: center;
 }
-
 .row.align-items-end {
     align-items: flex-end;
 }
 
-[class^="justify-content-"] {
-    --g:2;
+[class*="justify-content-"] {
 }
 
 .row.justify-content-start {
     justify-content: flex-start;
 }
-
 .row.justify-content-center {
     justify-content: center;
 }
-
 .row.justify-content-end {
     justify-content: flex-end;
 }
-
 .row.justify-content-around {
     justify-content: space-around;
 }
-
 .row.justify-content-between {
     justify-content: space-between;
 }
-
 .row.justify-content-evenly {
     justify-content: space-evenly;
 }
 
-[class^="g-"] {
-    --gutter: calc(1.5rem * var(--gutter-ratio, 1.5));
+[class*="g-"] {
+    --gutterX: calc(1.5rem * var(--gutter-ratio, 1));
+    --gutterY: calc(1.5rem * var(--gutterY-ratio, 1));
 }
 
 .row.g-0 {
     --gutter-ratio: 0;
 }
-
 .row.g-1 {
     --gutter-ratio: 0.25;
 }
@@ -100,6 +91,52 @@ main {
 }
 .row.g-5 {
     --gutter-ratio: 3;
+}
+
+[class*="gx-"] {
+    --gutterX: calc(1.5rem * var(--gutter-ratio, 1));
+}
+
+.row.gx-0 {
+    --gutter-ratio: 0;
+}
+.row.gx-1 {
+    --gutter-ratio: 0.25;
+}
+.row.gx-2 {
+    --gutter-ratio: 0.5;
+}
+.row.gx-3 {
+    --gutter-ratio: 1;
+}
+.row.gx-4 {
+    --gutter-ratio: 1.5;
+}
+.row.gx-5 {
+    --gutter-ratio: 3;
+}
+
+[class*="gy-"] {
+    --gutterY: calc(1.5rem * var(--gutterY-ratio, 1));
+}
+
+.row.gy-0 {
+    --gutterY-ratio: 0;
+}
+.row.gy-1 {
+    --gutterY-ratio: 0.25;
+}
+.row.gy-2 {
+    --gutterY-ratio: 0.5;
+}
+.row.gy-3 {
+    --gutterY-ratio: 1;
+}
+.row.gy-4 {
+    --gutterY-ratio: 1.5;
+}
+.row.gy-5 {
+    --gutterY-ratio: 3;
 }
 
 /* col- */
@@ -120,14 +157,14 @@ main {
 }
 
 .row > .col,
-.row > [class^="col-"],
-.row > [class^="col-xl-"],
-.row > [class^="col-lg-"],
-.row > [class^="col-md-"],
-.row > [class^="col-sm-"],
-.row > [class^="col-xs-"] {
-    padding-left: calc(var(--gutter) / 2);
-    padding-right: calc(var(--gutter) / 2);
+.row > [class*="col-"],
+.row > [class*="col-xl-"],
+.row > [class*="col-lg-"],
+.row > [class*="col-md-"],
+.row > [class*="col-sm-"],
+.row > [class*="col-xs-"] {
+    padding-left: calc(var(--gutterX) / 2);
+    padding-right: calc(var(--gutterX) / 2);
     flex-shrink: 0;
     flex-basis: auto;
 }
@@ -137,16 +174,16 @@ main {
     flex-wrap: nowrap;
 }
 
-.row > [class^="col-"],
-.row > [class^="col-xl-"],
-.row > [class^="col-lg-"],
-.row > [class^="col-md-"],
-.row > [class^="col-sm-"],
-.row > [class^="col-xs-"] {
+.row > [class*="col-"],
+.row > [class*="col-xl-"],
+.row > [class*="col-lg-"],
+.row > [class*="col-md-"],
+.row > [class*="col-sm-"],
+.row > [class*="col-xs-"] {
     flex-wrap: wrap;
     flex-basis: calc(
-        var(--col-index) * (100% - 12 * var(--gutter)) / 12 +
-            (var(--col-index) - 1) * var(--gutter)
+        var(--col-index) * (100% - 12 * var(--gutterX)) / 12 +
+            (var(--col-index) - 1) * var(--gutterX)
     );
 }
 
@@ -188,6 +225,50 @@ main {
 }
 .col-12 {
     --col-index: 12;
+}
+
+/* Offset */
+
+.row > [class*="offset-"] {
+    padding-left: calc(
+        (var(--col-offset) * (100% - 12 * var(--gutterX)) / 12) +
+        var(--gutterX) * (var(--col-offset) * 2 + 1 ) / 2
+            
+    );
+}
+
+.offset-1 {
+    --col-offset: 1;
+}
+.offset-2 {
+    --col-offset: 2;
+}
+.offset-3 {
+    --col-offset: 3;
+}
+.offset-4 {
+    --col-offset: 4;
+}
+.offset-5 {
+    --col-offset: 5;
+}
+.offset-6 {
+    --col-offset: 6;
+}
+.offset-7 {
+    --col-offset: 7;
+}
+.offset-8 {
+    --col-offset: 8;
+}
+.offset-9 {
+    --col-offset: 9;
+}
+.offset-10 {
+    --col-offset: 10;
+}
+.offset-11 {
+    --col-offset: 11;
 }
 
 @media (max-width: 1399.98px) {
