@@ -1,0 +1,419 @@
+/* xxl */
+:root {
+    --col-index: 0;
+    --gutter: 24px;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+.block {
+    background-color: yellowgreen;
+    color: #fff;
+    height: 50px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1320px;
+    background-color: red;
+}
+
+/* row- */
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100px;
+    margin-left: calc(-1 * var(--gutter) / 2);
+    margin-right: calc(-1 * var(--gutter) / 2);
+}
+
+[class^="align-items-"] {
+}
+
+.row.align-items-start {
+    align-items: flex-start;
+}
+
+.row.align-items-center {
+    align-items: center;
+}
+
+.row.align-items-end {
+    align-items: flex-end;
+}
+
+[class^="justify-content-"] {
+    --g:2;
+}
+
+.row.justify-content-start {
+    justify-content: flex-start;
+}
+
+.row.justify-content-center {
+    justify-content: center;
+}
+
+.row.justify-content-end {
+    justify-content: flex-end;
+}
+
+.row.justify-content-around {
+    justify-content: space-around;
+}
+
+.row.justify-content-between {
+    justify-content: space-between;
+}
+
+.row.justify-content-evenly {
+    justify-content: space-evenly;
+}
+
+[class^="g-"] {
+    --gutter: calc(1.5rem * var(--gutter-ratio, 1.5));
+}
+
+.row.g-0 {
+    --gutter-ratio: 0;
+}
+
+.row.g-1 {
+    --gutter-ratio: 0.25;
+}
+.row.g-2 {
+    --gutter-ratio: 0.5;
+}
+.row.g-3 {
+    --gutter-ratio: 1;
+}
+.row.g-4 {
+    --gutter-ratio: 1.5;
+}
+.row.g-5 {
+    --gutter-ratio: 3;
+}
+
+/* col- */
+
+[class^="align-self-"] {
+}
+
+.align-self-start {
+    align-self: flex-start;
+}
+
+.align-self-center {
+    align-self: center;
+}
+
+.align-self-end {
+    align-self: flex-end;
+}
+
+.row > .col,
+.row > [class^="col-"],
+.row > [class^="col-xl-"],
+.row > [class^="col-lg-"],
+.row > [class^="col-md-"],
+.row > [class^="col-sm-"],
+.row > [class^="col-xs-"] {
+    padding-left: calc(var(--gutter) / 2);
+    padding-right: calc(var(--gutter) / 2);
+    flex-shrink: 0;
+    flex-basis: auto;
+}
+
+.row > .col {
+    flex-grow: 1;
+    flex-wrap: nowrap;
+}
+
+.row > [class^="col-"],
+.row > [class^="col-xl-"],
+.row > [class^="col-lg-"],
+.row > [class^="col-md-"],
+.row > [class^="col-sm-"],
+.row > [class^="col-xs-"] {
+    flex-wrap: wrap;
+    flex-basis: calc(
+        var(--col-index) * (100% - 12 * var(--gutter)) / 12 +
+            (var(--col-index) - 1) * var(--gutter)
+    );
+}
+
+.col-0 {
+    --col-index: 0;
+}
+.col-1 {
+    --col-index: 1;
+}
+.col-2 {
+    --col-index: 2;
+}
+.col-3 {
+    --col-index: 3;
+}
+.col-4 {
+    --col-index: 4;
+}
+.col-5 {
+    --col-index: 5;
+}
+.col-6 {
+    --col-index: 6;
+}
+.col-7 {
+    --col-index: 7;
+}
+.col-8 {
+    --col-index: 8;
+}
+.col-9 {
+    --col-index: 9;
+}
+.col-10 {
+    --col-index: 10;
+}
+.col-11 {
+    --col-index: 11;
+}
+.col-12 {
+    --col-index: 12;
+}
+
+@media (max-width: 1399.98px) {
+    /* xl */
+    main {
+        max-width: 1140px;
+    }
+    .col-xl-0 {
+        --col-index: 0;
+    }
+    .col-xl-1 {
+        --col-index: 1;
+    }
+    .col-xl-2 {
+        --col-index: 2;
+    }
+    .col-xl-3 {
+        --col-index: 3;
+    }
+    .col-xl-4 {
+        --col-index: 4;
+    }
+    .col-xl-5 {
+        --col-index: 5;
+    }
+    .col-xl-6 {
+        --col-index: 6;
+    }
+    .col-xl-7 {
+        --col-index: 7;
+    }
+    .col-xl-8 {
+        --col-index: 8;
+    }
+    .col-xl-9 {
+        --col-index: 9;
+    }
+    .col-xl-10 {
+        --col-index: 10;
+    }
+    .col-xl-11 {
+        --col-index: 11;
+    }
+    .col-xl-12 {
+        --col-index: 12;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    /* lg */
+    main {
+        max-width: 960px;
+    }
+    .col-lg-0 {
+        --col-index: 0;
+    }
+    .col-lg-1 {
+        --col-index: 1;
+    }
+    .col-lg-2 {
+        --col-index: 2;
+    }
+    .col-lg-3 {
+        --col-index: 3;
+    }
+    .col-lg-4 {
+        --col-index: 4;
+    }
+    .col-lg-5 {
+        --col-index: 5;
+    }
+    .col-lg-6 {
+        --col-index: 6;
+    }
+    .col-lg-7 {
+        --col-index: 7;
+    }
+    .col-lg-8 {
+        --col-index: 8;
+    }
+    .col-lg-9 {
+        --col-index: 9;
+    }
+    .col-lg-10 {
+        --col-index: 10;
+    }
+    .col-lg-11 {
+        --col-index: 11;
+    }
+    .col-lg-12 {
+        --col-index: 12;
+    }
+}
+
+@media (max-width: 991.98px) {
+    /* md */
+    main {
+        max-width: 720px;
+    }
+    .col-md-0 {
+        --col-index: 0;
+    }
+    .col-md-1 {
+        --col-index: 1;
+    }
+    .col-md-2 {
+        --col-index: 2;
+    }
+    .col-md-3 {
+        --col-index: 3;
+    }
+    .col-md-4 {
+        --col-index: 4;
+    }
+    .col-md-5 {
+        --col-index: 5;
+    }
+    .col-md-6 {
+        --col-index: 6;
+    }
+    .col-md-7 {
+        --col-index: 7;
+    }
+    .col-md-8 {
+        --col-index: 8;
+    }
+    .col-md-9 {
+        --col-index: 9;
+    }
+    .col-md-10 {
+        --col-index: 10;
+    }
+    .col-md-11 {
+        --col-index: 11;
+    }
+    .col-md-12 {
+        --col-index: 12;
+    }
+}
+@media (max-width: 767.98px) {
+    /* sm */
+    main {
+        max-width: 540px;
+    }
+    .col-sm-0 {
+        --col-index: 0;
+    }
+    .col-sm-1 {
+        --col-index: 1;
+    }
+    .col-sm-2 {
+        --col-index: 2;
+    }
+    .col-sm-3 {
+        --col-index: 3;
+    }
+    .col-sm-4 {
+        --col-index: 4;
+    }
+    .col-sm-5 {
+        --col-index: 5;
+    }
+    .col-sm-6 {
+        --col-index: 6;
+    }
+    .col-sm-7 {
+        --col-index: 7;
+    }
+    .col-sm-8 {
+        --col-index: 8;
+    }
+    .col-sm-9 {
+        --col-index: 9;
+    }
+    .col-sm-10 {
+        --col-index: 10;
+    }
+    .col-sm-11 {
+        --col-index: 11;
+    }
+    .col-sm-12 {
+        --col-index: 12;
+    }
+}
+@media (max-width: 575.98px) {
+    /* xs */
+    main {
+        max-width: auto;
+    }
+    .col-xs-0 {
+        --col-index: 0;
+    }
+    .col-xs-1 {
+        --col-index: 1;
+    }
+    .col-xs-2 {
+        --col-index: 2;
+    }
+    .col-xs-3 {
+        --col-index: 3;
+    }
+    .col-xs-4 {
+        --col-index: 4;
+    }
+    .col-xs-5 {
+        --col-index: 5;
+    }
+    .col-xs-6 {
+        --col-index: 6;
+    }
+    .col-xs-7 {
+        --col-index: 7;
+    }
+    .col-xs-8 {
+        --col-index: 8;
+    }
+    .col-xs-9 {
+        --col-index: 9;
+    }
+    .col-xs-10 {
+        --col-index: 10;
+    }
+    .col-xs-11 {
+        --col-index: 11;
+    }
+    .col-xs-12 {
+        --col-index: 12;
+    }
+}
