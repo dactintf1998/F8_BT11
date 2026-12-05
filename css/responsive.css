@@ -3,20 +3,61 @@
     /* desktop none */
     html {
         font-size: 49.5%;
+        width: 100%;
     }
-
     .wrapper {
         width: 69rem;
     }
-
+    .header__content {
+        padding: 8rem 0rem 1rem;
+    }
     .header-content__img {
+        margin-top: 9rem;
         scale: 0.8;
     }
-.header__navbar{
-    justify-content: space-between;
-}
+    .header__navbar {
+        justify-content: space-between;
+    }
     .navbar__main {
         display: none;
+    }
+    .header-img__tagtext {
+        left: -3.5em;
+        top: -6rem;
+    }
+    .header-img__tagtext + .header-img__tagtext {
+        left: 3rem;
+        top: 6rem;
+    }
+    .container1-content__text {
+        margin-top: 6rem;
+    }
+    .container1-content__text2 {
+        margin-top: 0rem;
+    }
+    .container1-content__img2 {
+        margin-top: 6rem;
+    }
+    .container1-img__abs {
+        width: 26.5%;
+        right: -9%;
+        top: 47%;
+    }
+    .container1-img__abs3 {
+        width: 17.6%;
+        left: -6%;
+        top: 32%;
+    }
+    .container1-img__abs4 {
+        width: 20.6%;
+        left: -3%;
+        top: 47%;
+    }
+    .reverse {
+        flex-direction: column-reverse;
+    }
+    .block__content {
+        margin: 2rem 0rem;
     }
 }
 @media (max-width: 991.98px) {
@@ -25,28 +66,60 @@
 
 @media (max-width: 767.98px) {
     /* tablet none  */
-
     .navbar__logo {
         display: none;
     }
-
     .navbar__main {
         display: none;
     }
-
     html {
         /* 62.5% of the default 16px browser font size = 10px */
         font-size: 36.45%;
+        width: 100%;
     }
     .wrapper {
-        width: 375px;
+        width: 85.5rem;
     }
-
-    header {
-        height: 710px;
+    .header-img__tagtext {
+        left: -1.2em;
+        top: -8rem;
+    }
+    .header-img__tagtext + .header-img__tagtext {
+        left: 1rem;
+        top: 8rem;
+    }
+    .header-content__img {
+        margin-top: 12rem;
+    }
+    .container1 {
+        padding: 6rem 0rem;
+    }
+    .container1-content__img {
+        display: none;
+    }
+    .container1-content__img2 {
+        margin-top: 6rem;
+    }
+    .container1-content__text {
+        margin-top: 0rem;
+    }
+    .container1-content__text2 {
+        margin-top: 0rem;
     }
 }
 
 @media (max-width: 575.98px) {
     /* tablet none  */
+    .wrapper {
+        width: 89.33%;
+    }
+    .btn--absolute {
+        font-size: 200% !important;
+    }
+}
+@media (max-width: 375.98px) {
+    /* tablet none  */
+    .header-content__img {
+        margin-top: 12rem;
+    }
 }

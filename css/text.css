@@ -1,95 +1,107 @@
 /* Text style */
+:root {
+    --font-heading: "Roboto Slab", serif;
+    --font-normal: "Manrope", sans-serif;
+}
 html {
     /* 62.5% of the default 16px browser font size = 10px */
     font-size: 62.5%;
 }
 
 h1 {
-    display: inline-block;
+    display: block;
     font-size: 6rem;
     line-height: 7rem;
     font-family: var(--font-heading);
     font-weight: 800;
 }
 h2 {
-    display: inline-block;
+    display: block;
     font-size: 4.2rem;
     line-height: 5.2rem;
     font-family: var(--font-heading);
     font-weight: 700;
 }
 h3 {
-    display: inline-block;
+    display: block;
     font-size: 2.4rem;
     line-height: 3.4rem;
     font-family: var(--font-heading);
     font-weight: 700;
 }
 h4 {
-    display: inline-block;
+    display: block;
     font-size: 2.2rem;
     line-height: 3.2rem;
     font-family: var(--font-normal);
     font-weight: 700;
 }
 h5 {
-    display: inline-block;
+    display: block;
     font-size: 2rem;
     line-height: 3rem;
     font-family: var(--font-normal);
     font-weight: 700;
 }
 .b1 {
-    display: inline-block;
-    font-size: 18px;
+    display: block;
+    font-size: 1.8rem;
     line-height: 3rem;
     font-family: var(--font-normal);
     font-weight: 600;
 }
+.b1b {
+    display: block;
+    font-size: 18px;
+    line-height: 30px;
+    font-family: var(--font-normal);
+    font-weight: 600;
+}
+
 .b2 {
-    display: inline-block;
+    display: block;
     font-size: 1.6rem;
     line-height: 2.8rem;
     font-family: var(--font-normal);
     font-weight: 600;
 }
 .subheading {
-    display: inline-block;
+    display: block;
     font-size: 1.8rem;
     line-height: 3rem;
     font-family: var(--font-heading);
     font-weight: 400;
 }
 .p1.medium {
-    display: inline-block;
+    display: block;
     font-size: 1.8rem;
     line-height: 3rem;
     font-family: var(--font-normal);
-    font-weight: 500;
+    font-weight: 500 !important;
 }
 .p1 {
-    display: inline-block;
+    display: block;
     font-size: 1.8rem;
     line-height: 3rem;
     font-family: var(--font-normal);
     font-weight: 400;
 }
 .p2 {
-    display: inline-block;
+    display: block;
     font-size: 1.6rem;
     line-height: 2.8rem;
     font-family: var(--font-normal);
     font-weight: 400;
 }
 .p3 {
-    display: inline-block;
+    display: block;
     font-size: 1.4rem;
     line-height: 2.4rem;
     font-family: var(--font-normal);
     font-weight: 400;
 }
 .medium16 {
-    display: inline-block;
+    display: block;
     font-size: 1.6rempx;
     line-height: 2.8rem;
 }
@@ -101,6 +113,6 @@ a {
 
 pre,
 code {
-    display: inline;
+    display: 
 }
 /* End text style */
