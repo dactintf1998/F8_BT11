@@ -26,16 +26,68 @@ img {
 .bg-color-white {
     background-color: var(--color-white);
 }
+.bg-color-green {
+    background-color: var(--color-green);
+}
+.subheading {
+    color: var(--color-red);
+}
+.bg-color-black h2,
+.bg-color-black h3,
+.bg-color-black h4,
+.bg-color-black h5,
+.bg-color-green h2,
+.bg-color-green h3,
+.bg-color-green h4,
+.bg-color-green h5 {
+    color: var(--color-white);
+}
+.bg-color-black p.p1,
+.bg-color-black p.p2,
+.bg-color-green p.p1,
+.bg-color-green p.p2 {
+    color: var(--color-gray2);
+}
+
+.bg-color-white h2,
+.bg-color-white h3 {
+    color: var(--color-black);
+}
+.bg-color-white p.p1 {
+    color: var(--color-gray);
+}
 .flex-column {
     display: flex;
     flex-direction: column;
-    gap:3rem;
+    gap: 3rem;
 }
 .wrapper {
     width: 1170px;
     margin-left: auto;
     margin-right: auto;
     position: relative;
+}
+.btn--primary {
+    background-color: var(--color-red) !important;
+    color: var(--color-white) !important;
+}
+.btn--primary2 {
+    color: var(--color-red) !important;
+}
+.btn--hidden {
+    display: none !important;
+}
+.btn--absolute {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.btn--absolute2 {
+    position: absolute;
+    top: 67%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 /* Header */
 header {
@@ -46,6 +98,10 @@ header {
 .header__navbar {
     position: relative;
 }
+.header__navbar p {
+    display: inline-block;
+}
+
 .navbar__logo {
 }
 .navbar__main {
@@ -68,13 +124,6 @@ header {
     text-wrap: nowrap;
     justify-content: center;
     align-items: center;
-}
-.btn--primary {
-    background-color: var(--color-red) !important;
-    color: var(--color-white) !important;
-}
-.btn--hidden {
-    display: none;
 }
 .header-content__img {
     display: block;
@@ -212,31 +261,6 @@ main {
 .container1__content {
     position: relative;
 }
-.container1:first-child .container1-content__text h2,
-.container1:first-child .container1-content__text h3 {
-    color: var(--color-white);
-}
-.container1-content__text p.subheading {
-    color: var(--color-red);
-}
-.container1:first-child .container1-content__text p.p1 {
-    color: var(--color-gray2);
-}
-
-.container1-content__text h2,
-.container1-content__text h3,
-.container1-content__text2 h2,
-.container1-content__text2 h3 {
-    color: var(--color-black);
-}
-.container1-content__text p.subheading,
-.container1-content__text2 p.subheading {
-    color: var(--color-red);
-}
-.container1-content__text p.p1,
-.container1-content__text2 p.p1 {
-    color: var(--color-gray);
-}
 .container1-content__img,
 .container1-content__img2 {
     position: relative;
@@ -272,7 +296,7 @@ main {
 .container1-img__abs4 {
     position: absolute;
     width: 20.6%;
-    left: -9%;
+    left: 3%;
     top: 50%;
     filter: hue-rotate(310deg) brightness(25%) saturate(1830%);
     transform: scaleX(-1);
@@ -295,7 +319,7 @@ main {
     color: var(--color-white);
 }
 .container2-content__card:hover .btn--hidden {
-    display: block;
+    display: block !important;
 }
 .card__img {
     object-fit: cover;
@@ -308,19 +332,10 @@ main {
     aspect-ratio: 1/1;
     border-radius: 50%;
 }
-.btn--absolute {
-    position: absolute;
-    top: 85%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
 .container2-content__btn {
     margin-top: 4rem;
 }
-.container2 .subheading {
-    color: var(--color-red);
-}
-.container2:nth-child(5) .container2-content__text h2 {
+.bg-color-black h2 {
     color: var(--color-white);
 }
 .container2:nth-child(5) .container2-content__text .p1 {
@@ -334,12 +349,12 @@ main {
     text-align: center;
     padding: 2rem 0rem;
 }
-.card__text h4 {
+/* .card__text h4 {
     color: var(--color-white);
 }
 .card__text .p2 {
     color: var(--color-gray2);
-}
+} */
 .block__content {
     background-color: #fff;
     width: 100%;
@@ -351,4 +366,21 @@ main {
 }
 .block__content img {
     width: 50%;
+}
+
+/* Footer */
+footer .navbar__logo {
+    filter: brightness(1500%);
+}
+
+/* Map */
+.embed-map-container {
+    overflow: hidden;
+    background: none !important;
+}
+.embed-map-frame {
+    width: 100%;
+    height: 270px;
+    filter: invert(90%);
+    object-fit: cover;
 }

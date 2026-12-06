@@ -116,6 +116,9 @@
     .btn--absolute {
         font-size: 200% !important;
     }
+    .container__btn2{
+        display: none;
+    }
 }
 @media (max-width: 375.98px) {
     /* tablet none  */
