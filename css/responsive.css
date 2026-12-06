@@ -59,6 +59,9 @@
     .block__content {
         margin: 2rem 0rem;
     }
+    .menu__btn {
+        display: block;
+    }
 }
 @media (max-width: 991.98px) {
     /* desktop none */
@@ -106,6 +109,10 @@
     .container1-content__text2 {
         margin-top: 0rem;
     }
+    #menu__checkbox:checked ~ .navbar__submenu {
+        top: 120%;
+        left: 0%;
+    }
 }
 
 @media (max-width: 575.98px) {
@@ -116,7 +123,7 @@
     .btn--absolute {
         font-size: 200% !important;
     }
-    .container__btn2{
+    .container__btn2 {
         display: none;
     }
 }
