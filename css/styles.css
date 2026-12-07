@@ -105,12 +105,13 @@ img {
     margin-left: auto;
     margin-right: auto;
     position: relative;
+    border: 1px solid red;
 }
-.btn--primary {
+.btn--primary-bg {
     background-color: var(--color-red) !important;
     color: var(--color-white) !important;
 }
-.btn--primary2 {
+.btn--primary-color {
     color: var(--color-red) !important;
 }
 .btn--hidden {
@@ -141,16 +142,16 @@ header {
     display: inline-block;
 }
 
-.navbar__logo {
+.header__navbar__logo {
 }
-.navbar__main {
+.header__navbar__main {
 }
-.navbar__right {
+.header__navbar__right {
 }
-.navbar__main a:hover {
+.header__navbar__main a:hover {
     color: var(--color-red);
 }
-.navbar__main .col:first-child a {
+.header__navbar__main .col:first-child a {
     color: var(--color-red);
 }
 .header__content {
@@ -295,18 +296,18 @@ header {
 .menu__btn input {
     display: none;
 }
-.navbar__submenu {
+.header__navbar__submenu {
     display: none;
 }
-#menu__checkbox:checked ~ .navbar__submenu {
+#menu__checkbox:checked ~ .header__navbar__submenu {
     display: flex;
     position: absolute;
     flex-wrap: nowrap;
-    top: 11rem;
-    left: -15rem;
+    top: 8rem;
+    left: -8rem;
     z-index: 2;
 }
-#menu__checkbox:checked ~ .navbar__opacity {
+#menu__checkbox:checked ~ .header__navbar__opacity {
     content: " ";
     position: fixed;
     display: block;
@@ -319,13 +320,15 @@ header {
 main {
     width: 100%;
 }
+.container,
 .container1,
 .container2 {
     padding: 8rem 0rem;
     overflow-x: hidden;
 }
-.container1__content {
-    position: relative;
+.container-top {
+    padding-top: 8rem;
+    overflow-x: hidden;
 }
 .container1-content__img,
 .container1-content__img2 {
@@ -337,7 +340,7 @@ main {
     height: 57rem;
     object-fit: cover;
 }
-.container1-img__abs {
+.container__img__abs {
     position: absolute;
     width: 25.6%;
     right: -13%;
@@ -345,21 +348,21 @@ main {
     filter: hue-rotate(312deg) brightness(192%) saturate(300%);
 }
 
-.container1-img__abs2 {
+.container__img__abs2 {
     position: absolute;
     width: 12.6%;
     right: 44%;
     top: 54%;
     filter: hue-rotate(312deg) brightness(192%) saturate(300%);
 }
-.container1-img__abs3 {
+.container__img__abs3 {
     position: absolute;
     width: 21.6%;
     left: -9%;
     top: 30%;
     filter: hue-rotate(310deg) brightness(55%) saturate(1830%);
 }
-.container1-img__abs4 {
+.container__img__abs4 {
     position: absolute;
     width: 20.6%;
     left: 3%;
@@ -373,54 +376,32 @@ main {
 }
 
 /* Container 2 */
-.container2-content__cards {
-    width: 100%;
-    margin-top: 5rem;
-}
-.container2-content__card {
+.container1__content {
     position: relative;
 }
-.container2-content__card:hover .container__btn {
+.container1__content:hover .container__btn {
     background-color: var(--color-red);
     color: var(--color-white);
 }
-.container2-content__card:hover .btn--hidden {
+.container1__content:hover .btn--hidden {
     display: block !important;
 }
-.card__img {
+.container__card__img {
     object-fit: cover;
     max-width: 100%;
     aspect-ratio: 1/1;
 }
-.card__avatar {
+.container__card__avatar {
     object-fit: cover;
     width: 6.4rem;
     aspect-ratio: 1/1;
     border-radius: 50%;
 }
-.container2-content__btn {
-    margin-top: 4rem;
-}
-.bg-color-black h2 {
-    color: var(--color-white);
-}
-.container2:nth-child(5) .container2-content__text .p1 {
-    color: var(--color-gray2);
-}
 
-.container2 .container2-content__text .p1 {
-    text-align: center;
-}
-.card__text {
+.container__card__text {
     text-align: center;
     padding: 2rem 0rem;
 }
-/* .card__text h4 {
-    color: var(--color-white);
-}
-.card__text .p2 {
-    color: var(--color-gray2);
-} */
 .block__content {
     background-color: #fff;
     width: 100%;
