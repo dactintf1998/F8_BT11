@@ -1,0 +1,197 @@
+$color-white: #ffffff;
+$color-red: #fd6038;
+$color-yellow: #fed464;
+$color-green: #017848;
+$color-black: #0e1411;
+$color-gray: #586863;
+$color-gray2: #beccc7;
+$color-wheat: #f8ebc9;
+
+html {
+    box-sizing: border-box;
+}
+img {
+    object-position: 50% 2%;
+}
+.reverse {
+    flex-direction: row;
+}
+.bg-color-wheat {
+    background-color: $color-wheat;
+}
+.bg-color-black {
+    background-color: $color-black;
+    h1 {
+        color: $color-white;
+    }
+    h2 {
+        color: $color-white;
+    }
+    h3 {
+        color: $color-white;
+    }
+    h4 {
+        color: $color-white;
+    }
+    h5 {
+        color: $color-white;
+    }
+    p.p1 {
+        color: $color-gray2;
+    }
+    p.p2 {
+        color: $color-gray2;
+    }
+}
+.bg-color-white {
+    background-color: $color-white;
+}
+.bg-color-semiblack {
+    background-color: #463733;
+}
+.bg-color-green {
+    background-color: $color-green;
+    h1 {
+        color: $color-white;
+    }
+    h2 {
+        color: $color-white;
+    }
+    h3 {
+        color: $color-white;
+    }
+    h4 {
+        color: $color-white;
+    }
+    h5 {
+        color: $color-white;
+    }
+    p.p1 {
+        color: $color-gray2;
+    }
+    p.p2 {
+        color: $color-gray2;
+    }
+}
+.bg-color-red {
+    background-color: $color-red;
+}
+.color-white {
+    color: $color-white;
+    h1 {
+        color: $color-black;
+    }
+    h2 {
+        color: $color-black;
+    }
+    h3 {
+        color: $color-black;
+    }
+    h4 {
+        color: $color-black;
+    }
+    h5 {
+        color: $color-black;
+    }
+    p.p1 {
+        color: $color-gray;
+    }
+    p.p2 {
+        color: $color-gray;
+    }
+}
+.color-yellow {
+    color: $color-yellow;
+}
+.subheading {
+    color: $color-red;
+}
+.iconsize {
+    font-size: 2rem;
+}
+.iconsize2 {
+    font-size: 5rem;
+}
+.text-start {
+    text-align: start !important;
+}
+.text-center {
+    text-align: center !important;
+}
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.padding {
+    padding: 1rem;
+}
+.wrapper {
+    width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.btn {
+    background-color: var(--color-white);
+    padding: 1.5rem 3.5rem 1.5rem;
+    display: flex;
+    text-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    &--primary {
+        background-color: $color-red !important;
+        color: $color-white !important;
+    }
+    &--primary2 {
+        color: $color-red !important;
+    }
+    &--absolute {
+        position: absolute;
+        top: 85%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    &--absolute2 {
+        position: absolute;
+        top: 67%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    &--hidden {
+        display: none !important;
+    }
+}
+header {
+    .header {
+        width: 100%;
+        overflow: hidden;
+        &__navbar {
+            position: relative;
+            p {
+                display: inline-block;
+            }
+            &__logo {
+            }
+            &__main {
+                a {
+                    &:hover {
+                        color: $color-red;
+                    }
+                }
+            }
+            &__right {
+            }
+        }
+    }
+}
+.container {
+    padding: 8rem 0rem;
+}
+.container3 {
+    &__content {
+        &__img {
+        }
+    }
+}

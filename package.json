@@ -1,0 +1,5 @@
+{
+    "scripts": {
+        "start": "sass scss:css --watch"
+    }
+}

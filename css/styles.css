@@ -4,6 +4,7 @@
     --color-yellow: #fed464;
     --color-green: #017848;
     --color-black: #0e1411;
+    --color-semiblack: #0e1411;
     --color-gray: #586863;
     --color-gray2: #beccc7;
     --color-wheat: #f8ebc9;
@@ -29,13 +30,51 @@ img {
 .bg-color-green {
     background-color: var(--color-green);
 }
+.bg-color-red {
+    background-color: var(--color-red);
+}
+.bg-color-semiblack {
+    background-color: var(--color-semiblack);
+}
+.color-yellow {
+    color: var(--color-yellow);
+}
+.color-red {
+    color: var(--color-red);
+}
+.color-white {
+    color: var(--color-white);
+}
+.color-semiblack {
+    color: var(--color-semiblack);
+}
 .subheading {
     color: var(--color-red);
 }
+.font-size2 {
+    font-size: 2rem;
+}
+.font-size5 {
+    font-size: 5rem;
+}
+.padding3-2 {
+    padding: 1.5rem;
+}
+.padding3 {
+    padding: 3rem;
+}
+.text-align-center {
+    text-align: center;
+}
+.text-align-start {
+    text-align: start;
+}
+.bg-color-black h1,
 .bg-color-black h2,
 .bg-color-black h3,
 .bg-color-black h4,
 .bg-color-black h5,
+.bg-color-green h1,
 .bg-color-green h2,
 .bg-color-green h3,
 .bg-color-green h4,
@@ -60,9 +99,6 @@ img {
     display: flex;
     flex-direction: column;
     gap: 3rem;
-}
-.padding {
-    padding: 3rem;
 }
 .wrapper {
     width: 1170px;
@@ -286,6 +322,7 @@ main {
 .container1,
 .container2 {
     padding: 8rem 0rem;
+    overflow-x: hidden;
 }
 .container1__content {
     position: relative;
